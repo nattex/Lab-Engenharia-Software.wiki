@@ -24,8 +24,11 @@
 
 ![image](https://github.com/user-attachments/assets/41b7bc89-4800-4574-bb08-1cd9b42555c2)
 
+## Visão de Processos - Diagrama de comunicação
+![image](https://github.com/user-attachments/assets/bc0dc4d6-e6a2-4dec-8c36-643e442e714c)
 
-## Visão de Desenvolvimento -  Diagrama de COmponentes
+
+## Visão de Desenvolvimento -  Diagrama de Componentes
 ***
 ![diagramaspacotes](https://github.com/user-attachments/assets/743081ee-f521-485e-b249-038d16d156b5)
 
