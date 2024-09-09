@@ -12,13 +12,17 @@
 
 ![image](https://github.com/user-attachments/assets/e96e7082-42a1-4f97-aadc-92f0d9cec0bc)
 
-## Visão Lógica - Diagrama de Estados
-***
-
+## Visão de desenvolvimento - Diagrama de Atividades
 ![WhatsApp Image 2024-09-09 at 12 45 32](https://github.com/user-attachments/assets/e04dd362-84ee-4049-bc1e-6f18c7603fb1)
+
+## Diagrama de sequencia
+
+![image](https://github.com/user-attachments/assets/bb43fe75-7507-4481-a401-d200dc480219)
+
 
 ## Visão de Desenvolvimento - Diagrama de Pacotes 
 
+![image](https://github.com/user-attachments/assets/41b7bc89-4800-4574-bb08-1cd9b42555c2)
 
 
 ## Visão de Desenvolvimento -  Diagrama de COmponentes
