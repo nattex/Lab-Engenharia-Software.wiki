@@ -7,10 +7,10 @@ https://drive.google.com/file/d/1UJTMOSxYQXOKzBkOSQnnZe1rZPSHJl00/view?usp=shari
 ## Link diagrama de estado
 ## Link diaragama de atividades:
 
-## Diagrama de pacotes: 
+## Link diagrama de pacotes: 
 https://drive.google.com/file/d/1KsLdYGJAwa19tcyTpDzGBPNNcyQXXQDi/view?usp=sharing
 
-## Diagrama de componentes:
+## Link diagrama de componentes:
 https://drive.google.com/file/d/1GlRkgIZjpOlE33xz49Ws32wm0a73ViGN/view?usp=sharing
 
 ## Link diagrama de Deployment:
