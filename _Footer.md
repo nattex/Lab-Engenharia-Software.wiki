@@ -3,12 +3,12 @@
 ## 1. Cenários de Negócio - Diagrama de Casos de Uso
 ***
 
-![image](https://github.com/user-attachments/assets/56f2e442-21b7-4a2d-b401-4c493dc7d514)
+![image](https://github.com/user-attachments/assets/5c75807b-7c5b-42f3-93af-2c3463ac5885)
 
 ## 2. Visão Lógia - Diagrama de Classes de Dominio 
 ***
 
-![image](https://github.com/user-attachments/assets/e96e7082-42a1-4f97-aadc-92f0d9cec0bc)
+![image](https://github.com/user-attachments/assets/5b657015-77b9-4515-b5bf-b798267116e5)
 
 ## Visão de desenvolvimento - Diagrama de Atividades
 ![image](https://github.com/user-attachments/assets/ebc8ee3d-8e16-4792-b8a0-336f09703a2b)
