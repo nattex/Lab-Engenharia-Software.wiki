@@ -38,6 +38,62 @@
 ![image](https://github.com/user-attachments/assets/1d4bc991-2168-4c1a-85e4-270a6d2e8682)
 
 
+## Visão Física - Diagrama de Pipeline
+***
+![Pipeline](https://github.com/user-attachments/assets/546000e4-57e5-4521-92ca-26ae5bb44648)
+Pipeline do Projeto:
+1.	Controle de Versão (GitHub/GitLab)
+○	Os repositórios do backend (Spring Boot) e frontend (Flask) estão no GitHub.
+○	Cada commit no branch principal (main) dispara a pipeline.
+________________________________________
+2.	Integração Contínua (CI):
+○	Testes automatizados são executados para validar alterações no código:
+■	Backend (Spring Boot):
+■	Build com Maven ou Gradle.
+■	Testes unitários e de integração.
+■	Frontend (Flask):
+■	Testes de rota e validações básicas com frameworks como pytest.
+○	Após a aprovação dos testes, os artefatos (como imagens Docker, se usadas) são gerados.
+________________________________________
+3.	Ambiente de Hospedagem (Render):
+Banco de Dados:
+○	Banco PostgreSQL configurado diretamente no Render.
+○	As credenciais (host, porta, usuário e senha) são gerenciadas via variáveis de ambiente fornecidas pelo Render.
+4.	Backend (Spring Boot):
+○	O backend é hospedado como um serviço web no Render.
+○	Pipeline do backend:
+1.	Código é clonado do repositório.
+2.	Dependências são instaladas (Maven/Gradle build).
+3.	O aplicativo é iniciado e conectado ao banco PostgreSQL configurado.
+4.	Variáveis de ambiente incluem:
+■	DB_URL (URL do banco no Render)
+■	DB_USERNAME (usuário)
+■	DB_PASSWORD (senha)
+5.	Frontend (Flask):
+○	O frontend é hospedado como outro serviço web no Render.
+○	Pipeline do frontend:
+1.	Código é clonado do repositório.
+2.	Dependências são instaladas (via pip e requirements.txt).
+3.	O aplicativo Flask é iniciado e configurado para se comunicar com o backend.
+________________________________________
+4.	Comunicação entre Backend e Frontend:
+○	O backend expõe uma API REST, e o Flask se comunica com ela por meio de chamadas HTTP.
+○	URLs dos serviços são configuradas usando variáveis de ambiente no Render.
+________________________________________
+5.	Deploy Contínuo (CD):
+○	Após os testes passarem, o Render faz o deploy automático das mudanças:
+■	Atualiza os serviços do backend e frontend.
+■	Sincroniza com o banco de dados, se necessário.
+________________________________________
+Fluxo Visual da Pipeline:
+1.	GitHub/GitLab
+→ Commit e push no branch principal.
+2.	Render CI/CD
+○	Serviço 1: Banco de Dados (PostgreSQL).
+○	Serviço 2: Backend (Spring Boot).
+○	Serviço 3: Frontend (Flask).
+3.	Deploy Automático
+○	Pipeline de teste → Deploy no ambiente do Render.
 
 
 
