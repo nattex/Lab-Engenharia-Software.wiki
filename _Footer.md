@@ -35,7 +35,7 @@
 
 ## Visão Física - Diagrama de Deployment
 ***
-![image](https://github.com/user-attachments/assets/fd0ffe0c-b2bc-4152-a86a-a7a665233d13)
+![image](https://github.com/user-attachments/assets/1d4bc991-2168-4c1a-85e4-270a6d2e8682)
 
 
 
