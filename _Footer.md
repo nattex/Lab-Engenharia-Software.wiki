@@ -40,7 +40,7 @@
 
 ## Visão Física - Diagrama de Pipeline
 ***
-![Pipeline](https://github.com/user-attachments/assets/546000e4-57e5-4521-92ca-26ae5bb44648)
+![Pipeline](https://github.com/user-attachments/assets/76f5bb4b-1d1e-4a6a-ac55-da60b230d135)
 Pipeline do Projeto:
 1.	Controle de Versão (GitHub/GitLab)
 ○	Os repositórios do backend (Spring Boot) e frontend (Flask) estão no GitHub.
